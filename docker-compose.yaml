@@ -1,0 +1,22 @@
+services:
+  slack-ai:
+    build: .
+    container_name: slack-ai
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - slack-ai-data:/app/data
+    networks:
+      - traefik-proxy
+    labels:
+      - "traefik.docker.network=traefik-proxy"
+      - "traefik.http.routers.slack-ai.rule=Host(`slack.arlint.dev`)"
+      - "traefik.http.routers.slack-ai.entrypoints=web"
+      - "traefik.http.services.slack-ai.loadbalancer.server.port=3001"
+
+volumes:
+  slack-ai-data:
+
+networks:
+  traefik-proxy:
+    external: true

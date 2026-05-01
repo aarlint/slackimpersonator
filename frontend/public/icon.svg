@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffb84d"/>
+      <stop offset="1" stop-color="#f5a623"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0d0d0f" stroke="url(#g)" stroke-width="2"/>
+  <!-- speech bubble path with notch -->
+  <path d="M16 18 H48 A4 4 0 0 1 52 22 V40 A4 4 0 0 1 48 44 H30 L22 52 V44 H16 A4 4 0 0 1 12 40 V22 A4 4 0 0 1 16 18 Z"
+        fill="none" stroke="url(#g)" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- neural nodes inside bubble -->
+  <circle cx="22" cy="27" r="2.6" fill="url(#g)"/>
+  <circle cx="42" cy="27" r="2.6" fill="url(#g)"/>
+  <circle cx="32" cy="36" r="3" fill="url(#g)"/>
+  <!-- node connections -->
+  <line x1="22" y1="27" x2="32" y2="36" stroke="url(#g)" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="42" y1="27" x2="32" y2="36" stroke="url(#g)" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="22" y1="27" x2="42" y2="27" stroke="url(#g)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 2"/>
+</svg>

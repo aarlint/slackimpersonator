@@ -1,0 +1,14 @@
+{
+  "name": "slack-ai",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@slack/bolt": "^3.22.0",
+    "better-sqlite3": "^9.4.3",
+    "express": "^4.18.2"
+  }
+}
